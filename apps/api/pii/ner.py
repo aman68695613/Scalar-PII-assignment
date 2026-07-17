@@ -45,8 +45,10 @@ def build_analyzer() -> AnalyzerEngine:
     return analyzer
 
 
+from typing import Optional
+
 # Module-level singleton — initialized once, reused across requests
-_analyzer: AnalyzerEngine | None = None
+_analyzer: Optional[AnalyzerEngine] = None
 
 
 def get_analyzer() -> AnalyzerEngine:

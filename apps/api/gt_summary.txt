@@ -1,0 +1,11 @@
+Ground truth spans: 1437
+
+  ADDRESS             :    2
+  DATE_TIME           :  614
+  EMAIL_ADDRESS       :   52
+  IN_PAN              :    4
+  LOCATION            :  417
+  ORG                 :    9
+  PERSON              :  247
+  PHONE_NUMBER        :   39
+  URL                 :   53

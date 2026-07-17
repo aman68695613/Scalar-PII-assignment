@@ -1,0 +1,13 @@
+Total text length: 328789 characters
+Total spans detected: 1649
+
+  ADDRESS             :    2
+  DATE_TIME           :  676
+  EMAIL_ADDRESS       :   52
+  IN_PAN              :  158
+  LOCATION            :  324
+  MEDICAL_LICENSE     :    2
+  NRP                 :   93
+  PERSON              :  250
+  PHONE_NUMBER        :   39
+  URL                 :   53

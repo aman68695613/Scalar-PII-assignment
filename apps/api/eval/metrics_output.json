@@ -1,0 +1,183 @@
+{
+  "per_type": {
+    "ADDRESS": {
+      "entity_type": "ADDRESS",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "DATE_TIME": {
+      "entity_type": "DATE_TIME",
+      "tp": 614,
+      "fp": 62,
+      "fn": 0,
+      "precision": 0.908284023668639,
+      "recall": 1.0,
+      "f1": 0.951937984496124,
+      "accuracy": 0.908284023668639
+    },
+    "EMAIL_ADDRESS": {
+      "entity_type": "EMAIL_ADDRESS",
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "IN_PAN": {
+      "entity_type": "IN_PAN",
+      "tp": 4,
+      "fp": 154,
+      "fn": 0,
+      "precision": 0.02531645569620253,
+      "recall": 1.0,
+      "f1": 0.04938271604938272,
+      "accuracy": 0.02531645569620253
+    },
+    "LOCATION": {
+      "entity_type": "LOCATION",
+      "tp": 417,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "MEDICAL_LICENSE": {
+      "entity_type": "MEDICAL_LICENSE",
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
+    },
+    "ORG": {
+      "entity_type": "ORG",
+      "tp": 0,
+      "fp": 0,
+      "fn": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
+    },
+    "PERSON": {
+      "entity_type": "PERSON",
+      "tp": 247,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.988,
+      "recall": 1.0,
+      "f1": 0.993963782696177,
+      "accuracy": 0.988
+    },
+    "PHONE_NUMBER": {
+      "entity_type": "PHONE_NUMBER",
+      "tp": 39,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "URL": {
+      "entity_type": "URL",
+      "tp": 53,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "micro_avg": {
+    "entity_type": "MICRO_AVG",
+    "tp": 1428,
+    "fp": 221,
+    "fn": 9,
+    "precision": 0.865979381443299,
+    "recall": 0.9937369519832986,
+    "f1": 0.9254698639014907,
+    "accuracy": 0.8612786489746683
+  },
+  "top_false_positives": [
+    {
+      "entity_type": "MEDICAL_LICENSE",
+      "text": "BI0000000",
+      "start": 307009,
+      "end": 307018,
+      "score": 1.0
+    },
+    {
+      "entity_type": "MEDICAL_LICENSE",
+      "text": "BI0000000",
+      "start": 307894,
+      "end": 307903,
+      "score": 1.0
+    },
+    {
+      "entity_type": "DATE_TIME",
+      "text": "2013",
+      "start": 155,
+      "end": 159,
+      "score": 0.85
+    },
+    {
+      "entity_type": "PERSON",
+      "text": "Baner Pune",
+      "start": 487,
+      "end": 497,
+      "score": 0.85
+    },
+    {
+      "entity_type": "DATE_TIME",
+      "text": "2018",
+      "start": 1597,
+      "end": 1601,
+      "score": 0.85
+    }
+  ],
+  "top_false_negatives": [
+    {
+      "entity_type": "ORG",
+      "text": "KSH INTERNATIONAL LIMITED",
+      "start": 182,
+      "end": 207
+    },
+    {
+      "entity_type": "ORG",
+      "text": "KSH INTERNATIONAL LIMITED",
+      "start": 7394,
+      "end": 7419
+    },
+    {
+      "entity_type": "ORG",
+      "text": "KSH International Limited",
+      "start": 8949,
+      "end": 8974
+    },
+    {
+      "entity_type": "ORG",
+      "text": "KSH INTERNATIONAL LIMITED",
+      "start": 10139,
+      "end": 10164
+    },
+    {
+      "entity_type": "ORG",
+      "text": "KSH International Limited",
+      "start": 23555,
+      "end": 23580
+    }
+  ]
+}

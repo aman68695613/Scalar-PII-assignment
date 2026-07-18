@@ -6,18 +6,6 @@
     "entity_type": "DATE_TIME"
   },
   {
-    "text": "KSH INTERNATIONAL LIMITED",
-    "start": 182,
-    "end": 207,
-    "entity_type": "ORG"
-  },
-  {
-    "text": "U28129PN1979PLC141032",
-    "start": 235,
-    "end": 256,
-    "entity_type": "ORG"
-  },
-  {
     "text": "Maharashtra",
     "start": 410,
     "end": 421,
@@ -186,12 +174,6 @@
     "entity_type": "DATE_TIME"
   },
   {
-    "text": "KSH INTERNATIONAL LIMITED",
-    "start": 7394,
-    "end": 7419,
-    "entity_type": "ORG"
-  },
-  {
     "text": "July 30, 1979",
     "start": 7604,
     "end": 7617,
@@ -292,12 +274,6 @@
     "start": 8890,
     "end": 8907,
     "entity_type": "DATE_TIME"
-  },
-  {
-    "text": "KSH International Limited",
-    "start": 8949,
-    "end": 8974,
-    "entity_type": "ORG"
   },
   {
     "text": "January 20, 2025",
@@ -402,12 +378,6 @@
     "entity_type": "PERSON"
   },
   {
-    "text": "KSH INTERNATIONAL LIMITED",
-    "start": 10139,
-    "end": 10164,
-    "entity_type": "ORG"
-  },
-  {
     "text": "KUSHAL SUBBAYYA HEGDE",
     "start": 10677,
     "end": 10698,
@@ -424,12 +394,6 @@
     "start": 11870,
     "end": 11881,
     "entity_type": "LOCATION"
-  },
-  {
-    "text": "-principle",
-    "start": 19933,
-    "end": 19943,
-    "entity_type": "IN_PAN"
   },
   {
     "text": "August 4, 2025",
@@ -684,12 +648,6 @@
     "entity_type": "PERSON"
   },
   {
-    "text": "KSH International Limited",
-    "start": 23555,
-    "end": 23580,
-    "entity_type": "ORG"
-  },
-  {
     "text": "July 30, 1979",
     "start": 23608,
     "end": 23621,
@@ -754,12 +712,6 @@
     "start": 24375,
     "end": 24380,
     "entity_type": "LOCATION"
-  },
-  {
-    "text": "KSH International Limited",
-    "start": 24791,
-    "end": 24816,
-    "entity_type": "ORG"
   },
   {
     "text": "Village Birdewadi",
@@ -1476,12 +1428,6 @@
     "entity_type": "LOCATION"
   },
   {
-    "text": "is situated) at least two Working Days prior to the Bid/Offer Opening Date, with the relevant financial ratios calculated at the Floor",
-    "start": 58774,
-    "end": 58908,
-    "entity_type": "ADDRESS"
-  },
-  {
     "text": "RoC",
     "start": 59199,
     "end": 59202,
@@ -1530,21 +1476,9 @@
     "entity_type": "LOCATION"
   },
   {
-    "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34or",
-    "start": 63854,
-    "end": 63930,
-    "entity_type": "URL"
-  },
-  {
-    "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35,",
+    "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35",
     "start": 63931,
-    "end": 64006,
-    "entity_type": "URL"
-  },
-  {
-    "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=40orsuch",
-    "start": 64188,
-    "end": 64268,
+    "end": 64005,
     "entity_type": "URL"
   },
   {
@@ -2544,12 +2478,6 @@
     "entity_type": "PERSON"
   },
   {
-    "text": "post-Offer",
-    "start": 110390,
-    "end": 110400,
-    "entity_type": "IN_PAN"
-  },
-  {
     "text": "Kushal Subbayya Hegde",
     "start": 110835,
     "end": 110856,
@@ -2584,12 +2512,6 @@
     "start": 111448,
     "end": 111473,
     "entity_type": "PERSON"
-  },
-  {
-    "text": "post-Offer",
-    "start": 112008,
-    "end": 112018,
-    "entity_type": "IN_PAN"
   },
   {
     "text": "Katyayani Balasubramanian",
@@ -6492,12 +6414,6 @@
     "entity_type": "DATE_TIME"
   },
   {
-    "text": "post-Offer",
-    "start": 275619,
-    "end": 275629,
-    "entity_type": "IN_PAN"
-  },
-  {
     "text": "84",
     "start": 275663,
     "end": 275665,
@@ -6648,12 +6564,6 @@
     "entity_type": "DATE_TIME"
   },
   {
-    "text": "KSH International Limited",
-    "start": 294942,
-    "end": 294967,
-    "entity_type": "ORG"
-  },
-  {
     "text": "Taluka-Khed\nPune",
     "start": 295015,
     "end": 295031,
@@ -6670,12 +6580,6 @@
     "start": 295055,
     "end": 295060,
     "entity_type": "LOCATION"
-  },
-  {
-    "text": "KSH International Limited",
-    "start": 295233,
-    "end": 295258,
-    "entity_type": "ORG"
   },
   {
     "text": "Pune",
@@ -7854,9 +7758,9 @@
     "entity_type": "PERSON"
   },
   {
-    "text": "http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes,",
+    "text": "http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes",
     "start": 308640,
-    "end": 308709,
+    "end": 308708,
     "entity_type": "URL"
   },
   {
@@ -7866,9 +7770,9 @@
     "entity_type": "LOCATION"
   },
   {
-    "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34,",
+    "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34",
     "start": 309032,
-    "end": 309115,
+    "end": 309114,
     "entity_type": "URL"
   },
   {
@@ -7878,15 +7782,15 @@
     "entity_type": "URL"
   },
   {
-    "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43,",
+    "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43",
     "start": 309718,
-    "end": 309801,
+    "end": 309800,
     "entity_type": "URL"
   },
   {
-    "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes&intmId=35,",
+    "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes&intmId=35",
     "start": 310244,
-    "end": 310316,
+    "end": 310315,
     "entity_type": "URL"
   },
   {
@@ -7908,27 +7812,15 @@
     "entity_type": "URL"
   },
   {
-    "text": "www.bseindia.com/Static/Markets/PublicIssues/RtaDp.aspx?and",
-    "start": 311404,
-    "end": 311463,
-    "entity_type": "URL"
-  },
-  {
-    "text": "www.nseindia.com/products/content/equities/ipos/asba_procedures.htm,",
+    "text": "www.nseindia.com/products/content/equities/ipos/asba_procedures.htm",
     "start": 311464,
-    "end": 311532,
+    "end": 311531,
     "entity_type": "URL"
   },
   {
-    "text": "https://www.bseindia.com/Static/PublicIssues/RtaDp.aspxand",
-    "start": 311808,
-    "end": 311866,
-    "entity_type": "URL"
-  },
-  {
-    "text": "https://www.nseindia.com/products/content/equities/ipos/asba_procedures.htm,",
+    "text": "https://www.nseindia.com/products/content/equities/ipos/asba_procedures.htm",
     "start": 311867,
-    "end": 311943,
+    "end": 311942,
     "entity_type": "URL"
   },
   {
@@ -8542,12 +8434,6 @@
     "start": 319765,
     "end": 319776,
     "entity_type": "LOCATION"
-  },
-  {
-    "text": "is located), at least two Working Days prior to the Bid/Offer Opening Date and shall be made available to the Stock Exchanges for the purposes of uploading on their respective websites. Pursuant to the Book Building",
-    "start": 319806,
-    "end": 320021,
-    "entity_type": "ADDRESS"
   },
   {
     "text": "RoC",

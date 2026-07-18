@@ -2,23 +2,33 @@
   "per_type": {
     "ADDRESS": {
       "entity_type": "ADDRESS",
-      "tp": 2,
-      "fp": 0,
+      "tp": 0,
+      "fp": 2,
       "fn": 0,
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "accuracy": 1.0
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
+    },
+    "DATE_OF_BIRTH": {
+      "entity_type": "DATE_OF_BIRTH",
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
     },
     "DATE_TIME": {
       "entity_type": "DATE_TIME",
-      "tp": 614,
+      "tp": 612,
       "fp": 62,
-      "fn": 0,
-      "precision": 0.908284023668639,
-      "recall": 1.0,
-      "f1": 0.951937984496124,
-      "accuracy": 0.908284023668639
+      "fn": 2,
+      "precision": 0.9080118694362018,
+      "recall": 0.996742671009772,
+      "f1": 0.9503105590062112,
+      "accuracy": 0.9053254437869822
     },
     "EMAIL_ADDRESS": {
       "entity_type": "EMAIL_ADDRESS",
@@ -32,13 +42,13 @@
     },
     "IN_PAN": {
       "entity_type": "IN_PAN",
-      "tp": 4,
-      "fp": 154,
+      "tp": 0,
+      "fp": 158,
       "fn": 0,
-      "precision": 0.02531645569620253,
-      "recall": 1.0,
-      "f1": 0.04938271604938272,
-      "accuracy": 0.02531645569620253
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.0
     },
     "LOCATION": {
       "entity_type": "LOCATION",
@@ -55,16 +65,6 @@
       "tp": 0,
       "fp": 2,
       "fn": 0,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "accuracy": 0.0
-    },
-    "ORG": {
-      "entity_type": "ORG",
-      "tp": 0,
-      "fp": 0,
-      "fn": 9,
       "precision": 0.0,
       "recall": 0.0,
       "f1": 0.0,
@@ -92,24 +92,24 @@
     },
     "URL": {
       "entity_type": "URL",
-      "tp": 53,
-      "fp": 0,
+      "tp": 49,
+      "fp": 4,
       "fn": 0,
-      "precision": 1.0,
+      "precision": 0.9245283018867925,
       "recall": 1.0,
-      "f1": 1.0,
-      "accuracy": 1.0
+      "f1": 0.9607843137254902,
+      "accuracy": 0.9245283018867925
     }
   },
   "micro_avg": {
     "entity_type": "MICRO_AVG",
-    "tp": 1428,
-    "fp": 221,
-    "fn": 9,
-    "precision": 0.865979381443299,
-    "recall": 0.9937369519832986,
-    "f1": 0.9254698639014907,
-    "accuracy": 0.8612786489746683
+    "tp": 1416,
+    "fp": 233,
+    "fn": 2,
+    "precision": 0.8587022437841115,
+    "recall": 0.998589562764457,
+    "f1": 0.9233778937072057,
+    "accuracy": 0.8576620230163537
   },
   "top_false_positives": [
     {
@@ -127,6 +127,13 @@
       "score": 1.0
     },
     {
+      "entity_type": "URL",
+      "text": "https://www.bseindia.com/Static/PublicIssues/RtaDp.aspxand",
+      "start": 311808,
+      "end": 311866,
+      "score": 0.95
+    },
+    {
       "entity_type": "DATE_TIME",
       "text": "2013",
       "start": 155,
@@ -139,45 +146,20 @@
       "start": 487,
       "end": 497,
       "score": 0.85
-    },
-    {
-      "entity_type": "DATE_TIME",
-      "text": "2018",
-      "start": 1597,
-      "end": 1601,
-      "score": 0.85
     }
   ],
   "top_false_negatives": [
     {
-      "entity_type": "ORG",
-      "text": "KSH INTERNATIONAL LIMITED",
-      "start": 182,
-      "end": 207
+      "entity_type": "DATE_TIME",
+      "text": "February 21, 2025",
+      "start": 25693,
+      "end": 25710
     },
     {
-      "entity_type": "ORG",
-      "text": "KSH INTERNATIONAL LIMITED",
-      "start": 7394,
-      "end": 7419
-    },
-    {
-      "entity_type": "ORG",
-      "text": "KSH International Limited",
-      "start": 8949,
-      "end": 8974
-    },
-    {
-      "entity_type": "ORG",
-      "text": "KSH INTERNATIONAL LIMITED",
-      "start": 10139,
-      "end": 10164
-    },
-    {
-      "entity_type": "ORG",
-      "text": "KSH International Limited",
-      "start": 23555,
-      "end": 23580
+      "entity_type": "DATE_TIME",
+      "text": "May 17, 2025",
+      "start": 30715,
+      "end": 30727
     }
   ]
 }

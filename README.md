@@ -18,6 +18,7 @@ The detection pipeline uses a three-layer approach wrapped in Microsoft Presidio
    - **Indian Aadhaar**: 12-digit format (spaced or dashed), first digit ≥ 2
    - **DIN (Director Identification Number)**: 8-digit with contextual labeling
    - **Addresses**: Heuristic-based — Indian PIN codes, context anchors ("Registered Office:", etc.), street-suffix keywords
+   - **IP addresses**: IPv4 (octet-range validated 0–255) + IPv6 regex. No instances in the Red Herring Prospectus, but the recognizer is implemented and tested.
 
 2. **NER layer** using spaCy with `en_core_web_md` for:
    - `PERSON` — individual names
@@ -74,6 +75,7 @@ The issuer's company name is treated as PII and redacted on every occurrence. Th
 | **Table cell boundaries** | PII that spans across multiple table cells won't be detected as a single entity. Each cell is analyzed independently. |
 | **DIN false positives** | 8-digit standalone numbers can match DIN patterns. We use very low confidence (0.2) for standalone matches and require "DIN" context for high confidence (0.9). |
 | **spaCy NER** | `en_core_web_md` occasionally misclassifies organization names as person names (and vice versa), particularly for single-word names. |
+| **No-instance recognizers** | SSN, credit card, IP address, and Aadhaar recognizers are fully implemented and tested but find 0 instances in this specific Red Herring Prospectus — expected, as the document contains none of these. |
 
 ## Extensibility: Adding a New PII Type
 

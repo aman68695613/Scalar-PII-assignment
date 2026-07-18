@@ -6,7 +6,7 @@ A production-quality PII (Personally Identifiable Information) redaction tool th
 
 ### 🚀 Live Demo
 
-**[Open the App →](https://pii-redaction-i606f4iod-aman-srivastavas-projects-1853fe21.vercel.app/)**
+**[Open the App →](https://pii-redaction-web.vercel.app/)**
 
 **How to use:**
 1. Click the upload zone and select your `.docx` file

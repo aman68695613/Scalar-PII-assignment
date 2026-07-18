@@ -2,6 +2,25 @@
 
 A production-quality PII (Personally Identifiable Information) redaction tool that reads a `.docx` Red Herring Prospectus, detects PII using a hybrid detection pipeline, replaces PII with consistent fake alternatives, and outputs a redacted `.docx` with formatting preserved.
 
+---
+
+### 🚀 Live Demo
+
+**[Open the App →](https://pii-redaction-i606f4iod-aman-srivastavas-projects-1853fe21.vercel.app/)**
+
+**How to use:**
+1. Click the upload zone and select your `.docx` file
+2. Click **"Detect & Redact PII"** and wait ~1 minute for the pipeline to process
+3. View all detected PII entities with their types, originals, and fake replacements
+4. Click **"Download Redacted .docx"** to get the output document with all PII replaced
+5. Click **"Evaluate Metrics"** to see precision/recall/F1 scores per entity type
+
+### 📊 Evaluation Report
+
+**[View Evaluation Report (P/R/F1 per PII type) →](./EVALUATION_REPORT.md)**
+
+---
+
 ## Approach
 
 ### Hybrid Detection Pipeline: Regex + spaCy NER + Microsoft Presidio
